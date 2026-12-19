@@ -91,6 +91,7 @@ The scheduled catalog health check uses the generated catalog to open `catalog-h
 
 This repo is both a community directory and an agent-ready index. Humans add MCP servers in markdown category pages; the indexer turns those entries into structured data that agents can search, inspect, and use to draft install configs.
 
+| [TxGuard](https://github.com/idioma/txguard) | Pre-sign transaction, EIP-712 & token firewall for AI agents across 6 EVM chains + Solana (x402 + EIP-191 signed) | Remote |
 ### Hosted MCP Index API
 
 TensorBlock provides the MCP Index API as free community infrastructure. We contribute the compute, hosting, data normalization, and ongoing maintenance needed to make this directory usable by agents and applications without requiring every user to clone the repo or parse markdown.
